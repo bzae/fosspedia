@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fosspedia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Barre de navigation (navbar) -->
+    <nav>
+        <div class="content-nav">
+            <div class="logo">
+                <a href="#">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-earth preview-icon"><path d="M21.54 15H17a2 2 0 0 0-2 2v4.54"/><path d="M7 3.34V5a3 3 0 0 0 3 3 2 2 0 0 1 2 2c0 1.1.9 2 2 2a2 2 0 0 0 2-2c0-1.1.9-2 2-2h3.17"/><path d="M11 21.95V18a2 2 0 0 0-2-2 2 2 0 0 1-2-2v-1a2 2 0 0 0-2-2H2.05"/><circle cx="12" cy="12" r="10"/></svg>
+                    <h1>F0SSpedia<span class="green">.fr</span></h1>
+                </a>
+            </div>
+
+            <ul class="ul-categories">
+                <li><a href="">En savoir +</a></li>
+                <li><a href="">Ressources</a></li>
+                <button class="btn-join-us">
+                    Nous rejoindre
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users preview-icon"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><path d="M16 3.128a4 4 0 0 1 0 7.744"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><circle cx="9" cy="7" r="4"/></svg>
+                </button>
+            </ul>
+            
+            <svg class="icon-menu" id="burger" onclick="MenuBurger()" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-text-align-justify preview-icon"><path d="M3 5h18"/><path d="M3 12h18"/><path d="M3 19h18"/></svg>
+        </div>
+
+        <!-- Menu pour mobile -->
+        <div id="card-menu" class="card-menu">
+            <ul>
+                <a href=""><li>En savoir +</li></a>
+                <a href=""><li>Ressources</li></a>
+                <button class="btn-join-us">
+                    Nous rejoindre
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users preview-icon"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><path d="M16 3.128a4 4 0 0 1 0 7.744"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><circle cx="9" cy="7" r="4"/></svg>
+                </button>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        
+    </section>
+
+    <!-- Section Main -->
+    <section class="main">
+
+        <!-- Content Philosophie FOSSpedia -->
+        <div class="content-philo">
+            <div class="header-philo" id="header-philo" onclick="DesConcept()">
+                <h2 class="h2-philo">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-brain preview-icon"><path d="M12 18V5"/><path d="M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4"/><path d="M17.707 6.294A3 3 0 1 0 12 5a3 3 0 1 0-5.707 1.294"/><path d="M17.996 5.125a4 4 0 0 1 2.526 5.77"/><path d="M18 18a4 4 0 0 0 2-7.465"/><path d="M19.967 17.482a4 4 0 1 1-7.967.517 4 4 0 1 1-7.967-.517"/><path d="M6 18a4 4 0 0 1-2-7.465"/><path d="M6.004 5.125a4 4 0 0 0-2.526 5.77"/></svg>
+                    Notre philosophie
+                </h2>
+                <svg class="svg-chevron-header" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right preview-icon"><path d="m9 18 6-6-6-6"/></svg>
+            </div>
+            <div id="p-about" class="about">
+                <p class="about-header"></p>
+                <p class="p-about">
+                    <b>F0SSpedia</b> est un endroit regroupant bonnes habitudes et reflexes à avoir dans le monde du numérique. Avec l'essor de l'internet, l'IA et le capitalisme a tout va, il est facile de se perdre et de passer à coté d'enjeux majeur en matière de <b>liberté</b>. Avec de grands discours, et cachés derrière l'innovation technologique, les grands groupes et les états ne se privent pas de récolter bon nombre d'informations, parfois sensibles sur leur très chères concitoyens. 
+                    Il est plus que temps de comprendre l'importance de l'<b>anonymat</b>, de la liberté d'agir sans être traqué, de penser sans être influencer, de pouvoir être maitre de ce que vous consommer (<i>même dans votre assiette</i>).
+                    F0SSpedia n'a pas pour vocation d'être la <i>solution</i> a tout problème, loin de là. Mais aspire à <b>réveiller</b> ceux qui ne se serait pas encore laisser plonger dans le coma numérique, où le smartphone est devenu l'extension de notre main (<i>voir de notre tête</i>).
+                    <br><br>
+                    <b>Mais alors, pourquoi <span class="blue">FOSS</span> ?</b>
+                    <br><br>
+                    Free and Open Source Software. C'est un des <b>piliers</b> d'une utilisation plus <b>consciente</b> de l'internet. Gratuit et le code source du logiciel est visible par tous. Pour ceux qui n'aurait toujours pas compris : vous pouvez voir comment à été conçut le logiciel que vous utilisez, voir s'il y a des trackers, des choses cachés qui pourrait nuire a votre utilisation. Donc en général, un logiciel open source ne prends pas le risque de caché des fourberies (<i>prenez garde tout de même ! Surtout à l'ère de l'IA...</i>). 
+                    <br><br>    
+                    Comme dit plus haut, c'est un <b>pilier</b> parmi d'autres. A travers ce site, et via les différentes sections, vous trouverez un tas d'habitudes, de reflexes à avoir et + encore afin d'avoir une utilisation plus consciente de l'internet et vous protéger au mieux de ce qui dirige ce nouveau monde.
+                    <br><br>
+                    <i class="nb-about"><b>Nota bene</b> : Cela ne reste que mon point de vue, mes conseils, mes recommandations. J'essaye au mieux de sourcer et documenter ce que j'avance. Rien est à prendre a la lettre et comme argent comptant.</p></i>
+            </div>
+        </div>
+
+        <!-- Content FOSS -->
+        <div class="content-foss">
+            <div class="header-foss">
+                <p class="p-header-foss">Ressources / Alternatives</p>
+                <h2 class="h2-foss">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-package preview-icon"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><polyline points="3.29 7 12 12 20.71 7"/><path d="m7.5 4.27 9 5.15"/></svg>
+                    Alternatives
+                </h2>
+                <p class="p-header-foss">Des logiciels libres pour remplacer ceux des grands groupes.</p>
+            </div>
+
+            <!-- Carte de Zen -->
+            <div class="card-foss">
+                <div class="banner"></div>
+                <div class="header-card-foss">
+                    <div class="hc-top-foss">
+                        <img src="./assets/img/zen-logo.png" alt="logo-zen">
+                        <div class="hc-title-foss">
+                            <h1>Zen Browser</h1>
+                            <div class="tag">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-globe preview-icon"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+                                NAVIGATEUR
+                            </div>
+                        </div>
+                    </div>
+                    <p class="hc-p-foss">Un navigateur libre basé sur Firefox, conçu pour une navigation minimale et organisée grâce aux onglets verticaux et aux espaces de travail. Zen offre aussi de nombreuse fonctionnalités lié à la vie privée.</p>
+                    <div class="btns">
+                        <a href="">
+                            <button class="btn-accent">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download preview-icon"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg>
+                                Télécharger
+                            </button>
+                        </a>
+                        <a href="">
+                            <button class="btn-glass">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-code preview-icon"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg>
+                                Code source
+                            </button>
+                        </a>
+                    </div>
+                </div>
+                <div class="spec-card-foss">
+                    <h2 class="sc-h2-foss">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-git-compare-arrows preview-icon"><circle cx="5" cy="6" r="3"/><path d="M12 6h5a2 2 0 0 1 2 2v7"/><path d="m15 9-3-3 3-3"/><circle cx="19" cy="18" r="3"/><path d="M12 18H7a2 2 0 0 1-2-2V9"/><path d="m9 15 3 3-3 3"/></svg>
+                        COMPARATIF
+                    </h2>
+                    <table class="comparison-table">
+                        <thead>
+                            <tr>
+                                <th>Critères</th>
+                                <th>Zen Browser</th>
+                                <th>Google Chrome</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th>Code source</th>
+                                <td class="positive">✓ Ouvert</td>
+                                <td>Partiellement ouvert</td>
+                            </tr>
+                            <tr>
+                                <th>Moteur</th>
+                                <td>Gecko</td>
+                                <td>Blink</td>
+                            </tr>
+                            <tr>
+                                <th>Prix</th>
+                                <td>Gratuit</td>
+                                <td>Gratuit</td>
+                            </tr>
+                            <tr>
+                                <th>Compatible Linux</th>
+                                <td>Oui</td>
+                                <td>Oui</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <p class="sc-p-foss">Zen : projet basé sur Firefox · licence MPL 2.0</p>
+                </div>
+            </div>
+
+            <!-- Carte de LibreOffice -->
+            <div class="card-foss">
+                <div class="banner"></div>
+                <div class="header-card-foss">
+                    <div class="hc-top-foss">
+                        <img src="./assets/img/writer-logo.png" alt="writer-logo">
+                        <div class="hc-title-foss">
+                            <h1>LibreOffice Writer</h1>
+                            <div class="tag">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-text preview-icon"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>
+                                BUREAUTIQUE
+                            </div>
+                        </div>
+                    </div>
+                    <p class="hc-p-foss">Un traitement de texte libre et complet pour rédiger et mettre en page des documents, même hors ligne, sans abonnement. Writer offre les mêmes fonctionnalités que Word, mais de manière gratuite.</p>
+                    <div class="btns">
+                        <a href="">
+                            <button class="btn-accent">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download preview-icon"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg>
+                                Télécharger
+                            </button>
+                        </a>
+                        <a href="">
+                            <button class="btn-glass">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-code preview-icon"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg>
+                                Code source
+                            </button>
+                        </a>
+                    </div>
+                </div>
+                <div class="spec-card-foss">
+                    <h2 class="sc-h2-foss">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-git-compare-arrows preview-icon"><circle cx="5" cy="6" r="3"/><path d="M12 6h5a2 2 0 0 1 2 2v7"/><path d="m15 9-3-3 3-3"/><circle cx="19" cy="18" r="3"/><path d="M12 18H7a2 2 0 0 1-2-2V9"/><path d="m9 15 3 3-3 3"/></svg>
+                        COMPARATIF
+                    </h2>
+                    <table class="comparison-table">
+                        <thead>
+                            <tr>
+                                <th>Critères</th>
+                                <th>Writer</th>
+                                <th>Microsoft Word</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th>Code source</th>
+                                <td class="positive">✓ Ouvert</td>
+                                <td>Propriétaire</td>
+                            </tr>
+                            <tr>
+                                <th>Format natif</th>
+                                <td>.odt</td>
+                                <td>.docx</td>
+                            </tr>
+                            <tr>
+                                <th>Prix</th>
+                                <td class="positive">Gratuit</td>
+                                <td>Payant</td>
+                            </tr>
+                            <tr>
+                                <th>Compatible Linux</th>
+                                <td>Oui</td>
+                                <td>Non</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <p class="sc-p-foss">Word dispose néanmoins d'une version Web gratuite.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Content Guides -->
+        <div class="content-guides">
+            <div class="header-guides">
+                <p class="p-header-guides">Ressources / Guides</p>
+                <h2 class="h2-guides">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book preview-icon"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"/></svg>
+                    Guides
+                </h2>
+                <p class="p-header-guides">Reprendre pas à pas la main sur le numérique.</p>
+            </div>
+            <div class="container-guides">
+                <div class="card-guide">
+                    <div class="hc-guide">
+                        <div class="tag">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-terminal preview-icon"><path d="m7 11 2-2-2-2"/><path d="M11 13h4"/><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/></svg>
+                            Linux
+                        </div>
+                        <p>Guide 01</p>
+                    </div>
+                    <h1>Pourquoi choisir Linux ?</h1>
+                    <p class="p-guide">Découvrir Linux, son focntionnement et ses avantages face à Windows. Mais aussi ses contraintes.</p>
+                    <div class="footer-guide">
+                        <div class="level">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-signal-low preview-icon"><path d="M2 20h.01"/><path d="M7 20v-4"/></svg>
+                            <p>Découverte</p>                            
+                        </div>
+                        <a href="">
+                            Lire le guide
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right preview-icon"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="card-guide">
+                    <div class="hc-guide">
+                        <div class="tag">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-terminal preview-icon"><path d="m7 11 2-2-2-2"/><path d="M11 13h4"/><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/></svg>
+                            Linux
+                        </div>
+                        <p>Guide 02</p>
+                    </div>
+                    <h1>Les bases de Linux</h1>
+                    <p class="p-guide">Découvrir Linux, son focntionnement et ses avantages face à Windows. Mais aussi ses contraintes.</p>
+                    <div class="footer-guide">
+                        <div class="level">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-signal-medium preview-icon"><path d="M2 20h.01"/><path d="M7 20v-4"/><path d="M12 20v-8"/></svg>
+                            <p>Pratique</p>                            
+                        </div>
+                        <a href="">
+                            Lire le guide
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right preview-icon"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer></footer>
+
+    <!-- JavaScript -->
+    <script src="./main.js"></script>
+</body>
+</html>
