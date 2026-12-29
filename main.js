@@ -17,7 +17,6 @@ document.addEventListener("click", function(event) {
 });
 
 // DesConcept SECTION
-
 const chevron = document.getElementById("header-philo");
 const contentDesc = document.getElementById("p-about");
 
