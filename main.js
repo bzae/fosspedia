@@ -1,27 +1,26 @@
-// MenuBurger SECTION
+// Menu burger
 const menu = document.getElementById("card-menu");
 const burger = document.getElementById("burger");
 
-function MenuBurger() {
-    if (menu.style.display === "flex") {
-        menu.style.display = "none";
-    } else {
-        menu.style.display = "flex";
-    }
-}
+burger.addEventListener("click", function() {
+    const isOpen = menu.classList.toggle("is-open");
+    burger.setAttribute("aria-expanded", isOpen);
+});
 
 document.addEventListener("click", function(event) {
-    if (!menu.contains(event.target) && !burger.contains(event.target)) {
-        menu.style.display = "none";
+    if (!menu.contains(event.target) &&
+        !burger.contains(event.target)) {
+        menu.classList.remove("is-open");
+        burger.setAttribute("aria-expanded", false);
     }
 });
 
-// DesConcept SECTION
-const chevron = document.getElementById("header-philo");
+// Notre philosophie
+const philoHeader = document.getElementById("header-philo");
 const contentDesc = document.getElementById("p-about");
 
-function DesConcept() {
-    const isOpen = chevron.classList.toggle("active");
-
-    contentDesc.style.display = isOpen ? "block" : "none";
-}
+philoHeader.addEventListener("click", function() {
+    const isOpen = philoHeader.classList.toggle("active");
+    contentDesc.hidden = !isOpen;
+    philoHeader.setAttribute("aria-expanded", isOpen);
+});
